@@ -1,0 +1,14 @@
+QUICKSHARE 3.0 — VERCEL DEPLOYMENT
+
+1. Extract QuickShare-Vercel.zip.
+2. Push the contents of quickshare-vercel/ to a GitHub repository.
+3. Import the repository into Vercel as a Next.js project.
+4. No environment variables are required.
+5. Deploy and open the same URL on both laptops.
+6. Laptop A: click Create 4-digit code.
+7. Laptop B: enter the four digits and click Join room.
+
+No application database or cloud file storage is used.
+PeerJS Cloud (0.peerjs.com) is used as a temporary WebRTC signaling service only.
+Text and files travel directly over the encrypted peer-to-peer data channel once connected.
+The 4-digit code is a short-lived room locator, not strong authentication. Share it privately.
