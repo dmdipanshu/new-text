@@ -350,7 +350,7 @@ export default function HomePage() {
         label: "quickshare-data",
         metadata: { app: "QuickShare" },
         reliable: true,
-        serialization: "none",
+        serialization: "binary",
       });
       attachConnection(connection);
       setNotice("Room found. Establishing an encrypted direct connection…");
